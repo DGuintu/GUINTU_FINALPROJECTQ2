@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT 10 Q2 Project | Meet the Creator</title>
+    
+    <!-- Bootstrap 5 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            min-height: 100vh;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #1e293b;
+        }
+        .navbar {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+        .main-card {
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            overflow: hidden;
+        }
+        .profile-banner {
+            background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+            height: 140px;
+        }
+        .avatar-circle {
+            width: 110px;
+            height: 110px;
+            background: #ffffff;
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+            margin-top: -55px;
+        }
+        .info-pill {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            transition: transform 0.2s ease;
+        }
+        .info-pill:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Shared Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html">
+                <i class="bi bi-code-square me-2"></i>ICT 10 Q2 Portfolio
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="sw1.html">
+                            <i class="bi bi-person-check me-1"></i>Seatwork 1: Member Checker
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="skillstest.html">
+                            <i class="bi bi-atom me-1"></i>Skills Test: Element Checker
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="drill2.html">
+                            <i class="bi bi-people me-1"></i>Drill 2: Club Directory
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold text-primary" href="index.html">
+                            <i class="bi bi-person-circle me-1"></i>Meet the Creator
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card main-card bg-white">
+                    <div class="profile-banner"></div>
+                    <div class="card-body px-4 px-md-5 pb-5 text-center">
+                        
+                        <!-- Profile Avatar -->
+                        <div class="avatar-circle rounded-circle mx-auto d-flex align-items-center justify-content-center text-primary mb-3">
+                            <i class="bi bi-person-workspace display-4"></i>
+                        </div>
+
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-2">ICT 10 Student Developer</span>
+                        <h2 class="fw-bold text-dark mb-1">Juan Dela Cruz</h2>
+                        <p class="text-muted mb-4">Grade 10 • Second Quarter AY 2026–2027</p>
+
+                        <!-- Favorite Quote -->
+                        <div class="p-3 bg-light rounded-4 border mb-4">
+                            <p class="fst-italic text-secondary mb-1">
+                                "First, solve the problem. Then, write the code."
+                            </p>
+                            <small class="text-muted fw-semibold">— John Johnson</small>
+                        </div>
+
+                        <!-- About Grid -->
+                        <div class="row g-3 text-start">
+                            <div class="col-md-4">
+                                <div class="info-pill p-3 h-100">
+                                    <h6 class="fw-bold text-primary mb-2">
+                                        <i class="bi bi-controller me-2"></i>Hobbies
+                                    </h6>
+                                    <p class="text-muted small mb-0">
+                                        Coding Python web apps, playing strategy games, reading sci-fi novels, and digital sketching.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="info-pill p-3 h-100">
+                                    <h6 class="fw-bold text-primary mb-2">
+                                        <i class="bi bi-stars me-2"></i>Interests
+                                    </h6>
+                                    <p class="text-muted small mb-0">
+                                        Web development, artificial intelligence, UI/UX design, and cybersecurity fundamentals.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="info-pill p-3 h-100">
+                                    <h6 class="fw-bold text-primary mb-2">
+                                        <i class="bi bi-rocket-takeoff me-2"></i>Future Dreams
+                                    </h6>
+                                    <p class="text-muted small mb-0">
+                                        To become a software engineer building helpful tools that solve everyday problems for students and communities.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
